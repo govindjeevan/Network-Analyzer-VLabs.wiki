@@ -25,3 +25,19 @@ An alternative to using J-Meter.
 Approach: Dynamic using Locust and fetching static assets ( Js, css files ) using BeautifulSoup
 
 https://tag1consulting.com/blog/drupal-loadtest-locust
+
+**17/03/19**
+
+* Successfully tested the capacity of http://sm-nitk.vlabs.ac.in/ manually varying the number of users connected to determine the maximum load possible. Viewed the results of the analysis on the default interface of locustio.
+
+**18/03/19**
+
+* Shifted to CLI interface of locustio instead of the flask app gui. Produced output in the form of a CSV file.
+
+* A bash script loop automated the process of calling the CLI commands, varying the host url, loaded from a urls.txt file. The number of users to be tested with is also varied with a step of 50 users in each iteration.
+
+**19/03/19**
+
+* Trying to incorporate event handlers to be triggered when requests are failing beyond a threshold thus determining when the capacity of the network is saturated.
+
+* Trying to load the CSV files generated in each iteration into GUI. 
