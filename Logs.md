@@ -54,3 +54,4 @@ https://tag1consulting.com/blog/drupal-loadtest-locust
 **23/03/19**
 * Upgraded pip after getting files locally.
 * locustio finally working on Rpi
+* https://tag1consulting.com/blog/distributed-load-testing-locust might help with IP spoonfing with locustio.
