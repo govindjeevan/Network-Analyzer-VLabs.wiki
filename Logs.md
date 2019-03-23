@@ -41,3 +41,15 @@ https://tag1consulting.com/blog/drupal-loadtest-locust
 * Trying to incorporate event handlers to be triggered when requests are failing beyond a threshold thus determining when the capacity of the network is saturated.
 
 * Trying to load the CSV files generated in each iteration into GUI. 
+
+**21/03/19**
+
+* Demonstrated work on desktop to Pruthviraj sir. Conducted a few tests and logged observations.
+
+**22/03/19**
+
+* Facing issues with getting locustio working on Rpi.
+
+**23/03/19**
+* Upgraded pip after getting files locally.
+* locustio finally working on Rpi
