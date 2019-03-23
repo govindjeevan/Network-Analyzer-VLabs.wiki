@@ -45,6 +45,7 @@ https://tag1consulting.com/blog/drupal-loadtest-locust
 **21/03/19**
 
 * Demonstrated work on desktop to Pruthviraj sir. Conducted a few tests and logged observations.
+* Requirement of listing IPs of all users connected.
 
 **22/03/19**
 
