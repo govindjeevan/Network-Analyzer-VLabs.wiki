@@ -56,3 +56,9 @@ https://tag1consulting.com/blog/drupal-loadtest-locust
 * locustio finally working on Rpi
 * https://tag1consulting.com/blog/distributed-load-testing-locust might help with IP spoonfing with locustio.
 * http://www.softwareqatest.com/qatweb1_example.html lots of alternatives.
+
+**30/03/19**
+* Different IP requirement could not be figured out with locust.
+
+**30/03/19**
+* Trying out other tools such as jmeter.
