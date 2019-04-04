@@ -62,3 +62,8 @@ https://tag1consulting.com/blog/drupal-loadtest-locust
 
 **30/03/19**
 * Trying out other tools such as jmeter.
+
+**01/03/18**
+* JMeter is promising. Have tried a simple test and works with threads. Threads not as efficient as locustio as it is not call back based.
+https://www.blazemeter.com/blog/how-to-send-jmeter-requests-from-different-ips
+https://www.blazemeter.com/blog/using-ip-spoofing-simulate-requests-different-ip-addresses-jmeter
