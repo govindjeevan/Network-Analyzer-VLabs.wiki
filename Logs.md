@@ -75,3 +75,5 @@ https://www.unixmen.com/assign-multiple-ip-addresses-to-one-interface-on-ubuntu-
 **03/03/18**
 * How to go about simulating real user(browser) behaviour on jmeter ( was taken care of while using locustio )
 https://www.blazemeter.com/blog/web-testing-jmeter-how-properly-handle-embedded-resources-html-responses
+
+* https://guide.blazemeter.com/hc/en-us/articles/206733719-How-to-make-JMeter-behave-more-like-a-real-browser
