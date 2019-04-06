@@ -80,3 +80,4 @@ https://www.blazemeter.com/blog/web-testing-jmeter-how-properly-handle-embedded-
 
 **04/03/18**
 * Jmeter is not asynch like locustio. Will cause issues when simulating large no. of users. https://www.blazemeter.com/blog/what%E2%80%99s-the-max-number-of-users-you-can-test-on-jmeter
+* https://pypi.org/project/netifaces/ Python package to get IP address /Mask etc
