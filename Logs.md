@@ -67,3 +67,7 @@ https://tag1consulting.com/blog/drupal-loadtest-locust
 * JMeter is promising. Have tried a simple test and works with threads. Threads not as efficient as locustio as it is not call back based.
 https://www.blazemeter.com/blog/how-to-send-jmeter-requests-from-different-ips
 https://www.blazemeter.com/blog/using-ip-spoofing-simulate-requests-different-ip-addresses-jmeter
+
+**02/03/18**
+* Assign multiple IP Addrs to linux
+https://www.unixmen.com/assign-multiple-ip-addresses-to-one-interface-on-ubuntu-15-10/
