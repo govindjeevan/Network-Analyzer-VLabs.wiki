@@ -77,3 +77,6 @@ https://www.unixmen.com/assign-multiple-ip-addresses-to-one-interface-on-ubuntu-
 https://www.blazemeter.com/blog/web-testing-jmeter-how-properly-handle-embedded-resources-html-responses
 
 * https://guide.blazemeter.com/hc/en-us/articles/206733719-How-to-make-JMeter-behave-more-like-a-real-browser
+
+**04/03/18**
+* Jmeter is not asynch like locustio. Will cause issues when simulating large no. of users. https://www.blazemeter.com/blog/what%E2%80%99s-the-max-number-of-users-you-can-test-on-jmeter
